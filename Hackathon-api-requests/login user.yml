@@ -4,12 +4,15 @@ info:
   seq: 2
 
 http:
-  method: GET
-  url: http://localhost:5000/auth/login
+  method: POST
+  url: http://localhost:5000/api/auth/login
   body:
     type: json
-    data: ""
-  auth: inherit
+    data: |-
+      {
+          "email": "test@example.com",
+          "password": "password123"
+      }
 
 settings:
   encodeUrl: true
